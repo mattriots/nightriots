@@ -6,6 +6,7 @@ const Music = () => {
          <div className="flex justify-center items-center py-20">
             <div className="w-3/4 max-w-3xl md:w-3/5">
                <iframe
+                  title="Night Riots on Spotify"
                   className="br-8"
                   src="https://open.spotify.com/embed/artist/67Dg546QfThu4PuanvFD8y?utm_source=generator&theme=0"
                   width="100%"
